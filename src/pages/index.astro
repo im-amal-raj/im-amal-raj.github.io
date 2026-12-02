@@ -7,6 +7,7 @@ import CraftFocusPills from '../components/react/CraftFocusPills';
 import InteractiveProjects from '../components/react/InteractiveProjects';
 import ScrollToTop from '../components/react/ScrollToTop';
 import ThemeToggle from '../components/react/ThemeToggle';
+import ScrollProgress from '../components/react/ScrollProgress';
 
 const rawProjects = await getCollection('projects');
 const projects = rawProjects
@@ -26,6 +27,7 @@ const writing = (await getCollection('writing')).sort(
 ---
 
 <BaseLayout>
+  <ScrollProgress client:idle />
   <!-- Floating Tactile Pill Navigation -->
   <header class="sticky top-4 z-40 mx-auto w-full max-w-3xl px-4 sm:px-6">
     <nav

@@ -1,48 +1,58 @@
-/* Compiled by powerpack design compile (clay-soft | polarity: light)
- * Constraint: Avoid sharp 0px corporate tables and cold slate grays; keep tactile rounded geometry.
- */
-@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 
 @theme {
-  --color-canvas: oklch(0.958 0.012 45);
-  --color-surface: oklch(0.988 0.006 45);
-  --color-surface-elevated: oklch(0.932 0.014 45);
-  --color-border: oklch(0.22 0.012 35 / 0.09);
-  --color-text-primary: oklch(0.19 0.012 35);
-  --color-text-secondary: oklch(0.48 0.014 40);
-  --color-accent: oklch(0.53 0.13 18);
+  --color-canvas: oklch(0.962 0.014 68);
+  --color-surface: oklch(0.988 0.008 68);
+  --color-surface-elevated: oklch(0.935 0.016 64);
+  --color-border: oklch(0.24 0.018 45 / 0.10);
+  --color-text-primary: oklch(0.21 0.018 45);
+  --color-text-secondary: oklch(0.46 0.018 48);
+  --color-accent: oklch(0.56 0.16 34);
+  --color-accent-soft: oklch(0.56 0.16 34 / 0.12);
   --radius-card: 20px;
   --radius-button: 9999px;
   --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
   --font-body: 'Inter', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ease-out-expo: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-spring: linear(0, 0.009, 0.035 2.1%, 0.141, 0.723 12.9%, 0.938 18.7%, 1.017, 1.077 25.5%, 1.088 28.5%, 1.077 32.5%, 1.019 42.9%, 0.996 51.3%, 1.002 68.5%, 1);
 }
 
 :root {
-  --color-canvas: oklch(0.958 0.012 45);
-  --color-surface: oklch(0.988 0.006 45);
-  --color-surface-elevated: oklch(0.932 0.014 45);
-  --color-border: oklch(0.22 0.012 35 / 0.09);
-  --color-text-primary: oklch(0.19 0.012 35);
-  --color-text-secondary: oklch(0.48 0.014 40);
-  --color-accent: oklch(0.53 0.13 18);
+  --color-canvas: oklch(0.962 0.014 68);
+  --color-surface: oklch(0.988 0.008 68);
+  --color-surface-elevated: oklch(0.935 0.016 64);
+  --color-border: oklch(0.24 0.018 45 / 0.10);
+  --color-text-primary: oklch(0.21 0.018 45);
+  --color-text-secondary: oklch(0.46 0.018 48);
+  --color-accent: oklch(0.56 0.16 34);
+  --color-accent-soft: oklch(0.56 0.16 34 / 0.12);
   --radius-card: 20px;
   --radius-button: 9999px;
   --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
   --font-body: 'Inter', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ease-out-expo: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-spring: linear(0, 0.009, 0.035 2.1%, 0.141, 0.723 12.9%, 0.938 18.7%, 1.017, 1.077 25.5%, 1.088 28.5%, 1.077 32.5%, 1.019 42.9%, 0.996 51.3%, 1.002 68.5%, 1);
 }
 
-.pp-enter {
-  transition: opacity 240ms var(--ease-spring), transform 240ms var(--ease-spring), display 240ms allow-discrete;
-  transition-behavior: allow-discrete;
+[data-theme="dark"],
+.dark {
+  --color-canvas: oklch(0.165 0.014 48);
+  --color-surface: oklch(0.205 0.015 48);
+  --color-surface-elevated: oklch(0.25 0.018 48);
+  --color-border: oklch(0.92 0.012 68 / 0.10);
+  --color-text-primary: oklch(0.94 0.012 68);
+  --color-text-secondary: oklch(0.72 0.015 62);
+  --color-accent: oklch(0.70 0.15 42);
+  --color-accent-soft: oklch(0.70 0.15 42 / 0.15);
 }
 
-@starting-style {
-  .pp-enter {
-    opacity: 0;
-    transform: translateY(6px);
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

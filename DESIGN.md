@@ -1,17 +1,28 @@
-# DESIGN SYSTEM & AESTHETIC GUIDELINES
+# DESIGN SYSTEM: Warm Analog Studio
 
 ## 1. Visual Direction
-- **Theme**: Deep obsidian / warm muted carbon (`#0a0a0c`, `#121216`).
-- **Surface Contrast**: Solid high-contrast text (`#f4f4f5`), secondary text (`#a1a1aa`), muted subtle borders (`rgba(255, 255, 255, 0.08)`).
-- **Restraint**: Maximum 1 accent color at rest (calm cyan/sky `#38bdf8` or emerald `#34d399`).
+- **Aesthetic**: Warm, cozy, tactile, and active. Soft linen/parchment in light mode; warm espresso/charcoal in dark mode.
+- **Light Mode**:
+  - Canvas: `oklch(0.962 0.014 68)` (warm linen)
+  - Surface: `oklch(0.988 0.008 68)` (soft paper)
+  - Surface Elevated: `oklch(0.935 0.016 64)` (warm sand)
+  - Text Primary: `oklch(0.21 0.018 45)` (warm ink)
+  - Text Secondary: `oklch(0.46 0.018 48)` (mutedumber)
+  - Accent: `oklch(0.56 0.16 34)` (warm terracotta)
+- **Dark Mode** (`[data-theme="dark"]`):
+  - Canvas: `oklch(0.165 0.014 48)` (warm espresso)
+  - Surface: `oklch(0.205 0.015 48)` (roasted carbon)
+  - Surface Elevated: `oklch(0.25 0.018 48)` (warm slate-wood)
+  - Text Primary: `oklch(0.94 0.012 68)` (warm cream)
+  - Text Secondary: `oklch(0.72 0.015 62)` (soft sand)
+  - Accent: `oklch(0.70 0.15 42)` (warm amber-terracotta)
 
 ## 2. Typography
-- **Headings**: Editorial, high-contrast, confident tracking (`-0.025em`). Solid colors only (never `bg-clip-text` gradients).
-- **Body**: Clean, readable sans-serif (e.g. system or distinctive humanist face), comfortable line-height (`1.65`).
-- **Code & Specs**: Clean monospace (JetBrains Mono or Berkeley Mono) for data, git hashes, and benchmarks.
+- **Display**: `Bricolage Grotesque` (expressive, warm geometric-humanist), `text-wrap: balance`.
+- **Body**: `Inter` (clean, legible), `line-height: 1.65`, `65ch` max measure.
+- **Mono**: `JetBrains Mono` for timestamps, tags, and technical metadata.
 
-## 3. UI Hierarchy & The Ladder of Laziness
-- **Rung 1**: Plain typography and whitespace beat cards.
-- **Rung 2**: Real screenshots, 60fps native captures, and SVG/Mermaid architecture diagrams beat toy interactive widgets.
-- **Rung 3**: Semantic HTML (`<details>`, `<a>`, `<time>`) beats complex JavaScript state machines.
-- **Rung 4**: Interactive components are ONLY allowed if they connect to real live data (e.g. search filter, theme toggle, live API feed).
+## 3. Motion & Interactivity
+- **Spring Physics**: Tactile, responsive springs (`stiffness: 380, damping: 28`) for pill tabs, cards, and expandable drawers.
+- **Reduced Motion**: Every animated component respects `prefers-reduced-motion: reduce`.
+- **Balance**: Interactive elements (filterable projects, craft explorer, live time/status pill, copy email, theme toggle, desk colophon) are purposeful and calm—never noisy.
