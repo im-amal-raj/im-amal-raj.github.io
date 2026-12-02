@@ -12,6 +12,17 @@ html {
   transition: background-color 240ms ease, color 240ms ease;
 }
 
+html.dark {
+  --color-canvas: oklch(0.175 0.012 35);
+  --color-surface: oklch(0.215 0.014 35);
+  --color-surface-elevated: oklch(0.255 0.016 35);
+  --color-border: oklch(0.95 0.01 45 / 0.11);
+  --color-text-primary: oklch(0.945 0.012 45);
+  --color-text-secondary: oklch(0.71 0.015 45);
+  --color-accent: oklch(0.67 0.145 24);
+  color-scheme: dark;
+}
+
 body {
   background-color: var(--color-canvas);
   color: var(--color-text-primary);
